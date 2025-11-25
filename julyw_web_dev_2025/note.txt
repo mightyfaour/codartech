@@ -1,0 +1,8 @@
+Array
+let student1 = "Victory";
+let student2 = "Anjola";
+let student1 = "Moses";
+
+let students = ["Victory", "Anjola", "Moses"];
+0,1,2
+

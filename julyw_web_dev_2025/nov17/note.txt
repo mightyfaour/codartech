@@ -1,0 +1,12 @@
+Data Structures, Modern Operators and Strings, Destructuring Arrays, Destructuring Objects, The Spread Operator
+(…), Rest Pattern and Parameters, Short Circuiting (&& and ||), The Nullish Coalescing Operator (??)
+
+common data Structures
+Arrays
+Objects
+Sets
+Maps
+***Modern Operators and Strings***
+***Destructuring allows you unpack values from Arrays into variables***
+
+***Spread Operator***

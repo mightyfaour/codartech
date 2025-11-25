@@ -1,0 +1,1 @@
+const timeDisplay = document.getElementById('time');

@@ -1,0 +1,5 @@
+HTTP METHODS
+GET         Retrieve data               get all user
+POST        Create new data             Add new data to the app
+PUT         Update existing data        update user info
+DELETE      Remove data                 delete record

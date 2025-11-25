@@ -1,0 +1,46 @@
+CSS Rules: Last Rule / Proximity, Specificity, ! important, Pseudo Classes - ( :link, : visited :: Hover, :first-child :last-child :nthchild
+(even/odd)) , Useful Properties: height, width, color, background color, border, Font-family, Font size, Font-style, Font
+weight., Relative & Absolute Units (px, %, em, rem)
+
+the cascade:
+-inline style (high priority)
+-internal style
+-external style(lowest priority)
+--Specificity {
+    inline style-1000 points
+    id selector - 100 points
+    class, attributes, Pseudo-class - 10 points
+    type selector - 1 point
+}
+-order(Proximity) ->last rule wins
+
+Pseudo Classes - ( :link, : visited :: Hover, :first-child :last-child :nthchild(even/odd)) 
+:link -> to style unvisited links -> a:link{color:blue;}
+:visited -> to style a visited link -> a:visited{color:purple;}
+:hover -> to style when mouse hovers over an element -> a:hover{color:red;}
+:first-child -> to select first child element -> p:first-child{color:green;}
+:last-child -> to select last child element -> p:last-child{color:orange;}
+:nth-child(even) -> to select even child element -> tr:nth-child(even){background:#eee;}
+:nth-child(odd) -> to select odd child element -> tr:nth-child(odd){background:#eee;}
+
+Usefulproperties
+dimensions:
+height -> to set height of an element -> height: 200px;
+width ->  to set width of an element -> width:50%;
+
+colors
+color -> to set text color -> color: red;
+background-color -> to set the background color -> background-color:lightblue;
+border -> to add borders -> border:2px solid black;
+
+Fonts:
+font-family: Arial, sans-serif, helvetica;
+font-size: 18px;
+font-style: italic;
+font-weight: bold;
+
+CSS units - Relative & Absolute
+px -> Absolute - font-size:16px;
+% -> Relative - width: 50%;
+em -> Relative - font-size:1.5em;
+rem -> Relative - font-size:1rem;

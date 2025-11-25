@@ -1,0 +1,22 @@
+/* All my styles goes here */
+.card{
+    width: 250px;
+    border: 2px solid #333;
+    padding: 20px;
+    margin: 50px auto;
+    position: relative;
+}
+.mine{
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    float: left;
+    margin-right: 15px;
+}
+.name{
+    position: relative;
+    z-index: 2;
+}
+.bio{
+    clear: both;
+}

@@ -1,0 +1,21 @@
+dynamic web page 
+a dynamic web page is 1 that displays different content each time it's loaded, based on data from the server, a database or user input
+
+http://localhost:4000/users/1
+
+app.get("/users/:id", (req, res) =>{
+    const id = req.param.id;
+    res.send(`your request user id:${id}`);
+});
+Templating 
+<%= %> ejs
+{{}} handlebar
+mustashe
+
+app.get('/', (req, res) =>{
+    res.send(`<h1>Hello ${req.query.name||"guest"}!</h1>`);
+});
+
+http://localhost:4000/?name=lateef
+
+Hello lateef!

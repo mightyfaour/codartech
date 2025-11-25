@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RESPONSIVENESS</title>
+    <style>
+        body{
+             background: rgba(0, 0, 0, 0.5);
+            background: url(https://upload.wikimedia.org/wikipedia/commons/a/a0/United_bank_of_Africa.png);
+            position: relative;
+        }
+        @media (max-width:600px) {
+            .container{
+                flex-direction: column;
+                padding: 1rem;
+            }
+        }
+        .box{
+            width: 100px;
+            height: 100px;
+            background: blue;
+            transform: scale(1.2);
+            /* transform: rotate(45deg); */
+            animation: move 3s infinite;
+        }
+        @keyframes move {
+            0% {transform: translateX(0);}
+            50% {transform: translateX(200px);}
+            100% {transform: translateX(0);}
+        }
+        .btn{
+            background: brown;
+            padding: 10px;
+            color: white;
+            transition: 0.10s ease;
+        }
+        .btn:hover{
+            background: rebeccapurple;
+        }
+        .card{
+            width: 200px;
+            height: 150px;
+            background: white;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+        }
+        .image-container{
+            width: 300px;
+            height: 200px;
+            background: url(https://upload.wikimedia.org/wikipedia/commons/a/a0/United_bank_of_Africa.png);
+            position: relative;
+        }
+        .overlay{
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background: rgba(0, 0, 0, 0.5);
+
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>My Name</h1>
+    </div>
+    <div class="box">
+        <h2>Your Name</h2>
+    </div>
+    <!-- <input type="button" name="submit"> -->
+    <button class="btn" type="submit" onclick="return register()">Sign Up</button>
+    <div class="card">
+
+    </div>
+    <div class="image-container">
+        <div class="overlay"></div>
+    </div>
+</body>
+</html>

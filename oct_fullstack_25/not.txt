@@ -1,0 +1,27 @@
+HTML
+CSS 
+JS
+ELEMENT   - OPENING TAG     <TAGNAME>
+            CLOSSING TAG    </TAGNAME>
+
+TAG -- <TAGNAME><tagname>
+
+<html></html>
+
+HEADINGS
+PARAGRAPH
+IMAGE
+LINKS
+LIST
+BODY
+HEAD
+TITLE ETC
+
+<html>
+<head>
+<title> </title>
+</head>
+<body>
+
+</body>
+</html>

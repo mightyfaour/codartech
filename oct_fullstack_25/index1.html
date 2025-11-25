@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <title>Class->2</title>
+    </head>
+    <body>
+        <table border="5">
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Country</th>
+            </tr>            
+            <tr>
+                <td>Mavelous</td>
+                <td>28</td>
+                <td>Jamaica</td>
+            </tr>
+            <tr>
+                <td>Tomiwa</td>
+                <td>45</td>
+                <td>Norway</td>
+            </tr>
+            <!-- form is used to collect user input and send it to a server for 
+            processing.
+            it uses the form tag <form></form> that contain input elemnent 
+            such as text field, check box, radio button etc  -->
+
+            <form action="submit_form.php" method="post">
+                <!-- text input used for single line text entry-->
+                 <input type="text" name="username" placeholder="yourmail@mail.com"><br><br>
+                 <input type="password" name="password" placeholder="Enter your password"><br><br>
+                 <input type="email" name="email" placeholder="Enter your mail"><br><br>
+
+                 <!-- checkbox : it allows user to select more than 1 option -->
+                  <label><input type="checkbox" name="skill" value="HTML">HTML</label><br>
+                  <label><input type="checkbox" name="skill" value="HTML">CSS</label><br>
+                  <label><input type="checkbox" name="skill" value="HTML">JAVASCRIPT</label><br>
+                  <br> <br>
+                  <label><input type="radio" name="male" value="male">Male</label>
+                  <label><input type="radio" name="female" value="female">Female</label>
+<br><br>
+                  <!-- Dropdown (used to select menu) -->
+                   <select name="Courses">
+                    <option value="cybersecurity">Cybersecurity</option>
+                    <option value="fullstack">Fullstack</option>
+                    <option value="data-science">Data Science</option>
+                   </select>
+            </form>
+
+
+        </table>
+    </body>
+</html>

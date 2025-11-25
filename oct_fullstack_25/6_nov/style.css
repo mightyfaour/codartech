@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h2{
+    background-color: blue;
+}
+p{
+    background-color: aqua;
+}
+.top{
+    background-color: chartreuse;
+}
+.section{
+    background-color: chocolate;
+}
+.footer{
+    background-color: darkgreen;
+
+}
+#top{
+    color: brown;
+    text-transform: uppercase;
+    background-color: darkseagreen;
+}
+#footer{
+    color: rgb(18, 226, 146);
+    text-transform:capitalize;
+    background-color: rgb(227, 30, 223);
+}
+div > .main {
+    background-color: rgb(182, 11, 182);
+}
+div 
+h1{
+    background-color: rgb(3, 54, 109);
+}
+

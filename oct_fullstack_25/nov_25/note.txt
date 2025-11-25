@@ -1,0 +1,23 @@
+RESPONSIVENESS 
+it means designing webpages that automatically adjust to different screen sizes(phone, tablet, laptop, desktop)
+
+TECHNIQUES FOR RESPONSIVENESS
+1) Media queries
+2) Fluid Layout(%, vw, vh)
+3) Flexbox and Grid
+4) Responsive images
+
+CSS TRANSFORM
+transform meansallowing to move, rotate, skew an element
+
+CSS TRANSITION
+A transition allows property change(e.g color, size) to happen happen smothly over time
+
+CSS ANIMATION
+animation allows moving /transforming using keyframes
+
+BOX SHADOW
+It adds shadow effects around an element
+
+OVERLAY
+is a semi-transparent layer placed ontop of another element

@@ -1,0 +1,29 @@
+MongoDB -> is a nosql (squel), document-oriented database that stores data in BSON (Binary JSON) format instead of the tabelike SQL
+key features:
+-Document based
+-Schemaless
+-Scalable
+-High performance
+-Great for real time application
+
+where MongoDB is used:
+- ecommerce
+- Banking and finacial system
+- Social networks
+- Real time analyst
+- Mobile/ IOT Apps
+- Inventory and order management
+
+1) MongoDB.com/try/download/community
+2) Download the msi installer
+3) install the MongoDB + MongoDBCompass
+4) Start the services from services -> MongoDB Server
+
+C -> Create
+R -> Read
+U -> Update
+D -> Delete
+
+
+
+

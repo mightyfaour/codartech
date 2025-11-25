@@ -1,0 +1,130 @@
+CSS LayOut II-Flex - (Flex container, direction, wrap, flow, justify-content, align-items, align-content, [order, grow,
+shrink, basis, flex, align-Self]). Grid
+
+FLEX BOX -> Its a one dimentional layout system used to arrange items horizontally(row) or vertically(column) with flexible spacing and alignment
+
+Purpose:
+1) makes layout easier
+2) handles responsiveness
+3) it aesily aligns, spaces and orders items
+
+html
+<div class="container">
+    <h1></h1>
+    <p></p>
+    <div></div>
+</div>
+css
+.container{
+    display: flex;
+}
+
+FLEX-DIRECTION
+it controls the main axis direction
+.container{
+    display: flex;
+    flex-direction: row;(row-reverse, column, column-reverse)
+}
+row -> [1] [2] [3]
+column->
+[1]
+[2]
+[3]
+FLEX-WRAP
+it controls weather item wrap to next line
+.container{
+    display: flex;
+    flex-wrap: wrap;(wrap, wrap-reverse)
+}
+FLEX-FLOW
+it is shorthand for direction and wrap
+.container{
+    display: flex;
+    flex-flow: row wrap;
+}
+JUSTIFY-CONTENT
+It aligns item horizontallyalong the main axis
+.container{
+    display: flex;
+    justify-content: space-between; (flex-start,flex-end, space-between, space-around, space-evenly)
+}
+ALIGN-ITEM
+it aligns items verticallyalong the cross axis
+.container{
+    display: flex;
+    align-items: center; (stretch, center, flex-start,flex-end, baseline)
+}
+ALIGN-CONTENT
+It works when multiple rows exist, controls spacing between rows
+.container{
+    display: flex;
+    align-content: space-around:(flex-start, flex-end, center, space-between, stretch)
+}
+
+FLEX-ITEM PROPERTIES
+order -> it changes the items position without changing the HTML
+
+.item1{
+    order:2
+}
+flex-grow-> it controls how much space each item takes as container expands
+.item1{
+    flex-grow:1;
+}
+flex-shrink -> It controls how items shrinks when space is small
+.item1{
+    flex-shrink:1;
+}
+FLEX-BASIS -> it controls the initial size of an item before growing or shrinking
+.item1{
+    flex-basis:200px;
+}
+flex(shorthand)
+.item1{
+    flex:1 0 200px;
+}
+align-Self -> it overrides align-item for individual items
+.item1{
+    align-Self:flex-end;
+}
+
+part1 -> flex box
+part2 -> flex item property
+part3 -> css Grid
+
+html
+<div class="container">
+    <h1></h1>
+    <p></p>
+    <div></div>
+</div>
+css
+.container{
+    display: Grid;
+}
+CSS Grid -> is a two-dimentional layoutsystem used to design both rows and columns at the same time.
+
+flexbox = one direction
+Grid = two directions
+.container{
+    display:grid;
+    grid-template-columns:200px 200px 200px;
+    grid-template-rows
+    grid-gap: 20px;
+}
+POSITION ITEMS
+grid-column
+
+
+
+
+POSITION ITEMS
+
+Practical Tasks
+Create a sticky navigation bar.
+
+Build two overlapping boxes with different z-index values.
+
+Float an image right and make text wrap around it.
+
+Use margin, padding, and border to style a "notification" message box.hkl

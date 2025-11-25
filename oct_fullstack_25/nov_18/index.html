@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Grid + Flex Header</title>
+    <!-- <link rel="Stylesheet" href="styles.css"> -->
+     <style>
+                /* FLEX NAVBAR */
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background: black;
+            color: white;
+        }
+        .nav-links{
+            display: flex;
+            gap: 20px;
+        }
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+        }
+        /* GRID PRODUCTs */
+        .products{
+            display: grid;
+            padding: 40px;
+            gap: 20px;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+
+        }
+        .product{
+            background: teal;
+            color: #fff;
+            padding: 40px;
+            font-size: 2rem;
+            text-align: center;
+        }
+        .card{
+            font-size: small;
+        }
+     </style>
+</head>
+<body>
+    <!-- header section -->
+    <header class="navbar">
+        <div class="logo">Codar</div>
+        <nav class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Product</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <!-- body section -->
+     <section class="products">
+        <div class="product">
+            <div class="card">
+                <img src="mine2.png" alt="my picture" class="mine" height="100" width="90">
+                <h2 class="item">HP</h2>
+                <h3 class="spec">EliteBook intel - Corei7</h3>
+                <p class="Desc">A brand new laptop ...</p>
+            </div>
+        </div>
+        <div class="product">2</div>
+        <div class="product">3</div>
+        <div class="product">4</div>
+        <div class="product">5</div>
+        <div class="product">6</div>
+     </section>
+
+    
+</body>
+</html>

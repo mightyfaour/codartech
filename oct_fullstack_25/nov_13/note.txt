@@ -1,0 +1,27 @@
+CSS II - Box model, Margin, Border, Padding. Position: Relative,Absolute, Fixed, Sticky. Z-index, Float, Clear
+
+the box model is a conceptual layout model in css where every element is treated as a rectangular box consusting of:
+1) Content
+2) Padding
+3) Border
+4)Margin
+
+<p class="box">This is a box model</p></p>This is the secon box model</p>
+Total element size = width + Padding + border + margin
+
+CSS - Position property 
+this where we control how elements are Positioned in the document flow
+static ->Default, normal flow
+relative -> Position relative to a normal spot
+Absolute -> position relative to the nearest Positioned ancestor
+fixed -> its to stay fixed relative to the view port(scroll-bar independently)
+
+Z-index -> 1, 2
+float -> it allows elements(usually images) towrap text around them
+clear -> it prevents elements from wrapping next to floated elements
+
+project focuss:
+-Box Model
+-Position relative and Absolute
+-Z-index
+-float & clear

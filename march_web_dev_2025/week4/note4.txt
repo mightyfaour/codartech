@@ -1,0 +1,32 @@
+Chaining Routes MiddleWare - local & 3rd Party Routers FileStructure / MVC Architecture & Refactoring Environment Variables
+
+GET
+POST
+PUT
+DELETE
+
+MiddleWare
+- local MiddleWare (loginin, authentication)
+- 3rd party MiddleWare(morgan, cors, body-parser)
+
+MVC ARCHITECTIRE
+M - Model
+V - View
+C - Controller
+
+project/
+│
+├── app.js
+├── package.json
+│
+├── routes/
+│   └── userRoutes.js
+│
+├── controllers/
+│   └── userController.js
+│
+├── models/
+│   └── userModel.js
+│
+└── views/
+    └── index.ejs

@@ -1,0 +1,10 @@
+Logical Assignment Operators, Looping Arrays: The for-of Loop, Enhanced Object Literals, Optional Chaining (?.), Looping
+Objects: Object Keys, Values, and Entries, Sets, Maps: Fundamentals, Maps: Iteration.
+
+Logical Assignment Operators
+||==  (-> OR Assignment Operator)
+&&== (-> AND Assignment Operator)
+??== (-> Nullish Assignment Operator)
+
+Mini Project (Students attendance system)
+
