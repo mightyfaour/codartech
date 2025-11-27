@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            display: flex;
+            justify-content: center;
+            padding: 40px;
+        }
+        .card{
+            width: 300px;
+            background: white;
+            border-radius: 50px;
+            overflow: hidden;
+            box-shadow: 0px 5px 30px rgba(0, 0, 0, 0.5);
+            transition: 0.3s ease;
+            position: relative;
+        }
+        .card:hover{
+            transform: translateY(-10px);
+        }
+        .profile{
+            width: 100%;
+            height:300px;
+            object-fit: cover;
+        }
+        .info{
+            padding: 20px;
+            position: relative;
+        }
+        .drpbtn{
+            margin-top: 20px;
+            padding: 8px 15px;
+            background: royalblue;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+        }
+        .dropdown-content{
+            display: none;
+            position: absolute;
+            width: 150px;
+            top: 50px;
+            right: 20px;
+            z-index: 10;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+        .info:hover{
+            display: block;
+        }
+        @media(max-width:600px){
+            .card {
+                width: 95%;
+            }
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <img src="/oct_fullstack_25/nov_25/mine2.png" class="profile">
+            <div class="info">
+                <h2>Rtd. Engr. Philip Neo</h2>
+                <p>Software Engineer</p>
+
+                <button class="drpbtn">More</button>
+                <div class="dropdown-content">
+                    <a href="#">Portfolio</a>
+                    <a href="#">Contact</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>
