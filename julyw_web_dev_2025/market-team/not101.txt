@@ -1,0 +1,41 @@
+programming -> is an act of writing instructions to the computer on how to perform a specific task or to solve a problem
+
+programming language:
+1)javascript
+2)python
+3)java
+4)c++
+5)php
+c#
+
+syntax -> 
+console.log("Hello Philip");   
+web development :
+frontend: 
+HTML
+CSS
+JAVASCRIPT
+ framework
+ -Reactjs
+ -Angularjs
+ -Veu
+backend
+-database
+-authentication
+nodejs, express
+django
+springboot
+
+fullstack
+frontend and backend
+HTML
+HTML tags
+text, image links
+form
+semantic HTML
+CSS
+colors
+fonts
+box model
+animation and transition
+responsive

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registeration</title>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <td>Row 1, Cell 1</td>
+            <td>Row 1, Cell 2</td>
+            <td>Row 1, Cell 3</td>
+            <td>row 1, cell4</td>
+        </tr>
+        <tr>
+            <td>Row 2, Cell 1</td>
+            <td>Row 2, Cell 2</td>
+            <td>Row 2, Cell 3</td>
+        </tr>
+    </table>
+    <form>
+        <h2>Registeration Form</h2>
+        <!-- input type = textarea -->
+         <textarea rows="4" cols="40"> type your message here...</textarea><br><br>
+        <!-- input type = select -->
+        <select name="country" id="country" required>
+            <option value="" disabled selected>Select your country</option>
+            <option value="usa">USA</option>
+            <option value="canada">Canada</option>
+            <option value="uk">UK</option>
+            <option value="australia">Australia</option>
+        </select>
+        <br><br>
+        <!-- input type = radio -->
+        <label >Gender</label><br>
+        <label><input type="radio" id="male" name="gender" value="male" required>Male</label>
+        
+        <label><input type="radio" id="female" name="gender" value="female" required>Female</label>
+        <br><br>
+        <!-- input type = checkbox -->
+        <label>list of courses:</label>
+        <label><input type="checkbox" id="math" name="course" value="math">Math</label>
+        <label><input type="checkbox" id="science" name="course" value="science">Science</label>
+        <label><input type="checkbox" id="history" name="course" value="history">History</label>
+        <br><br>
+
+        <!-- input type = text -->
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username" required><br><br>
+        <!-- input type = email -->
+        <label for="email">Email:</label><br>
+        <input type="email" id="email" name="email" required><br><br>
+        <!-- input type = password -->
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" required><br><br>
+        
+        <input type="submit" value="Submit">
+    </form>
+    
+</body>
+</html>

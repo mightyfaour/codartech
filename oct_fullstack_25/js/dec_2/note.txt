@@ -1,0 +1,1 @@
+LINKING JS FILE -> is the process of linking js file (.js) to an html file so that the browser can execute the js code

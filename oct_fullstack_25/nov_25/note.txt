@@ -30,8 +30,7 @@ git init -> start a repo
 git add . -> add all files
 git commit -m "message" -> save changes
 git status -> check changes
-git log -> view commit history
-git branch -> list branches
+git log -> view commit hranches
 git checkout -b dev -> create + switch branch
 git push -> upload to Github
 git pull -> download updates

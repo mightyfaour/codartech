@@ -1,0 +1,11 @@
+comment
+single line comment (#)
+multi line comment ('''  ''')
+python literals
+-python numeric literals
+(integer literals) -5, 1 
+floating point literals
+python strings literals
+" "
+'e'
+""
